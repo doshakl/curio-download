@@ -5,9 +5,11 @@
 ## [⬇ تنزيل Curio للماك](https://github.com/doshakl/curio-download/releases/latest/download/Curio.dmg)
 
 One click starts the download. Open the file, then drag Curio into Applications.
+
 ضغطة واحدة تبدأ التنزيل. افتح الملف، ثم اسحب Curio إلى مجلد التطبيقات.
 
 The first time, if your Mac says it can't open Curio: open System Settings ▸ Privacy & Security and press **Open Anyway**. You do this only once.
+
 في أول مرة، إن قال جهازك إنه لا يستطيع فتح Curio: افتح إعدادات النظام ← الخصوصية والأمن، واضغط **فتح على أي حال**. تفعل هذا مرة واحدة فقط.
 
 ---
@@ -15,6 +17,7 @@ The first time, if your Mac says it can't open Curio: open System Settings ▸ P
 ### [⬇ Chrome extension · إضافة Chrome](https://github.com/doshakl/curio-download/releases/latest/download/Curio-Chrome-Extension.zip)
 
 Optional: it adds a Save button to pictures on any website. Curio shows you how to add it the first time you open it (Settings ▸ Browser).
+
 اختيارية: تضيف زر حفظ على الصور في أي موقع. يشرح لك Curio طريقة إضافتها عند أول فتح (الإعدادات ← المتصفح).
 
 ---
